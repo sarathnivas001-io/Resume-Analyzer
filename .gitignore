@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Streamlit secrets (optional)
+.streamlit/secrets.toml
+
+# IDE files (optional)
+.vscode/
+.idea/
